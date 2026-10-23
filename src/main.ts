@@ -1,4 +1,4 @@
-import { PORT, __DEV__ } from './app.config'
+import { PORT, __DEV__, TRUST_PROXY } from './app.config'
 import path from 'path'
 import moduleAlias from 'module-alias'
 moduleAlias.addAlias('@', path.join(__dirname, './'))
@@ -34,7 +34,7 @@ export async function createApp() {
         SwaggerModule.setup('docs', app, document)
     }
     app.enableCors({})
-    app.set('trust proxy', true)
+    app.set('trust proxy', TRUST_PROXY)
     app.use(limiter)
     app.use(helmet({}))
     app.use(fileLogger)
