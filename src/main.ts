@@ -13,7 +13,15 @@ import { limiter } from './middlewares/limit.middleware'
 import { AllExceptionsFilter } from './filters/all-exceptions.filter'
 import { AppModule } from './app.module'
 
-async function bootstrap() {
+/**
+ * 创建应用并完成全局中间件、过滤器、拦截器、管道的装配。
+ * 抽成独立函数便于测试直接启动完整应用。
+ *
+ * @author CaoMeiYouRen
+ * @export
+ * @returns
+ */
+export async function createApp() {
     const app = await NestFactory.create<NestExpressApplication>(AppModule)
     if (__DEV__) {
         const options = new DocumentBuilder()
@@ -26,6 +34,7 @@ async function bootstrap() {
         SwaggerModule.setup('docs', app, document)
     }
     app.enableCors({})
+    app.set('trust proxy', true)
     app.use(limiter)
     app.use(helmet({}))
     app.use(fileLogger)
@@ -33,10 +42,17 @@ async function bootstrap() {
     app.useGlobalFilters(new AllExceptionsFilter())
     app.useGlobalInterceptors(new TimeoutInterceptor())
     app.useGlobalPipes(new ValidationPipe())
-    app.set('trust proxy', true)
 
-    await app.listen(PORT)
-    console.log(`Docs http://127.0.0.1:${PORT}/docs`)
+    return app
 }
 
-bootstrap()
+export async function bootstrap() {
+    const app = await createApp()
+    await app.listen(PORT)
+    console.log(`Docs http://127.0.0.1:${PORT}/docs`)
+    return app
+}
+
+if (require.main === module) {
+    bootstrap()
+}
