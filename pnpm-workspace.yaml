@@ -12,7 +12,8 @@ overrides:
   "@babel/helpers": ^7.26.10
   tmp: ^0.2.4
   validator: ^13.15.20
-  glob: ^11.1.0
+  # GHSA-3g3m-2fjr-6pw4 影响 glob >=9.0.0 <13.0.7
+  glob: ^13.0.7
   # test-exclude@6 依赖 glob@7 的默认函数导出，与上面的 glob@11 覆盖不兼容，会导致 jest 覆盖率崩溃
   test-exclude: ^7.0.1
   brace-expansion@^1: ^1.1.21
