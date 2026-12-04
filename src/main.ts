@@ -1,7 +1,7 @@
 import { PORT, __DEV__, TRUST_PROXY } from './app.config'
 import path from 'path'
-import moduleAlias from 'module-alias'
-moduleAlias.addAlias('@', path.join(__dirname, './'))
+import { addAlias } from 'module-alias'
+addAlias('@', path.join(__dirname, './'))
 import { NestFactory } from '@nestjs/core'
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger'
 import { NestExpressApplication } from '@nestjs/platform-express'
