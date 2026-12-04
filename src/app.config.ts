@@ -1,4 +1,5 @@
 import dotenv from 'dotenv'
+import { maskEnv } from './utils/env'
 const modes = [
     '.env.local',
     '.env',
@@ -18,7 +19,7 @@ export const NODE_ENV = env.NODE_ENV
 export const __DEV__ = NODE_ENV === 'development'
 
 if (__DEV__) {
-    console.log(envObj)
+    console.log(maskEnv(envObj))
 }
 
 export const PORT = Number(env.PORT || 3000)
