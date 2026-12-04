@@ -46,7 +46,8 @@ export class AllExceptionsFilter<T extends Error> implements ExceptionFilter {
                 message = ErrorMessageList.get(statusCode) || e.message
             }
         } else if (e instanceof Error) {
-            message = e.message
+            // 生产环境不向客户端暴露未知异常的内部细节
+            message = __DEV__ ? e.message : '服务器内部错误'
         }
         if (__DEV__ && e instanceof Error) {
             stack = e.stack

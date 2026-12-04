@@ -52,12 +52,12 @@ describe('AllExceptionsFilter', () => {
         })
     })
 
-    it('普通 Error 兜底为 500 并保留 message', () => {
+    it('普通 Error 在生产环境兜底为 500 且不暴露内部信息', () => {
         filter.catch(new Error('数据库连接失败'), host)
         expect(status).toHaveBeenCalledWith(500)
         expect(json).toHaveBeenCalledWith({
             statusCode: 500,
-            message: '数据库连接失败',
+            message: '服务器内部错误',
         })
     })
 
