@@ -29,6 +29,7 @@ overrides:
   minimatch@10: ^11.0.10
   js-yaml: ^4.3.0
   ini: ^1.3.6
+  minimatch@11: ^11.0.10
 peerDependencyRules:
   ignoreMissing:
     - "@types/mongoose"
