@@ -7,7 +7,7 @@ settings:
 overrides:
   multer: ^2.2.0
   '@types/superagent': ^8.1.0
-  '@typegoose/typegoose': ^13.5.0
+  '@typegoose/typegoose': ^13.6.0
   mongodb: ^7.10.0
   mongoose: 9.13.4
   formidable: ^3.2.4
@@ -52,8 +52,8 @@ importers:
         specifier: ^11.4.7
         version: 11.4.7(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@11.2.1)(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)
       '@typegoose/typegoose':
-        specifier: ^13.5.0
-        version: 13.5.0(mongoose@9.13.4)
+        specifier: ^13.6.0
+        version: 13.6.0(mongoose@9.13.4)
       axios:
         specifier: ^1.22.0
         version: 1.22.0(debug@4.4.3(supports-color@8.1.1))(supports-color@8.1.1)
@@ -104,7 +104,7 @@ importers:
         version: 2.1.2
       nestjs-typegoose-next:
         specifier: ^0.1.4
-        version: 0.1.4(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@11.2.1)(@typegoose/typegoose@13.5.0(mongoose@9.13.4))(mongoose@9.13.4)
+        version: 0.1.4(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@11.2.1)(@typegoose/typegoose@13.6.0(mongoose@9.13.4))(mongoose@9.13.4)
       reflect-metadata:
         specifier: ^0.2.2
         version: 0.2.2
@@ -1084,8 +1084,8 @@ packages:
   '@tybys/wasm-util@0.10.2':
     resolution: {integrity: sha512-RoBvJ2X0wuKlWFIjrwffGw1IqZHKQqzIchKaadZZfnNpsAYp2mM0h36JtPCjNDAHGgYez/15uMBpfGwchhiMgg==}
 
-  '@typegoose/typegoose@13.5.0':
-    resolution: {integrity: sha512-RnOq5DK3u/X2JrenVRttxu/UDTH3cruHT+oNuZXHBYjNRe3x7ftGM27vD0R+xFFlBzRYLpEH8NLPmaM4C2cPZQ==}
+  '@typegoose/typegoose@13.6.0':
+    resolution: {integrity: sha512-VcjjVvBKtY+by/PBRc99hGcipsSngjFA7f2rZO3mgZd9bjPLquvf+a1Tzp2I8Z1U7Cy+JgPlxn+Rtk8pMP/rAg==}
     engines: {node: '>=20.19.0'}
     peerDependencies:
       mongoose: 9.13.4
@@ -3441,7 +3441,7 @@ packages:
     peerDependencies:
       '@nestjs/common': ^7.0.0 ||^8.0.0
       '@nestjs/core': ^7.0.0 ||^8.0.0
-      '@typegoose/typegoose': ^13.5.0
+      '@typegoose/typegoose': ^13.6.0
       mongoose: 9.13.4
 
   node-abort-controller@3.1.1:
@@ -3838,6 +3838,11 @@ packages:
 
   semver@7.8.5:
     resolution: {integrity: sha512-Y7/KDsb8LjooZpwaqGyulO6DQlksgCncchHGk+sZIY4SBvUocMBEFH5Ur1fI4dV+Jvl0w6cjvucaIi40puRioA==}
+    engines: {node: '>=10'}
+    hasBin: true
+
+  semver@7.8.6:
+    resolution: {integrity: sha512-9lpSSU4Mly3mrtruwLs1eLK6+gzbzqeBFwRNjIjE+9LuDpWdYctrQlQ3ej1Ilgi7gknpsTRnPoLP8DpCHqHIJw==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -5495,13 +5500,13 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@typegoose/typegoose@13.5.0(mongoose@9.13.4)':
+  '@typegoose/typegoose@13.6.0(mongoose@9.13.4)':
     dependencies:
       lodash: 4.18.1
       loglevel: 1.9.2
       mongoose: 9.13.4
       reflect-metadata: 0.2.2
-      semver: 7.8.5
+      semver: 7.8.6
       tslib: 2.9.1
 
   '@types/babel__core@7.20.5':
@@ -7054,7 +7059,7 @@ snapshots:
       minimatch: 3.1.5
       node-abort-controller: 3.1.1
       schema-utils: 3.3.0
-      semver: 7.8.5
+      semver: 7.8.6
       tapable: 2.3.3
       typescript: 5.9.3
       webpack: 5.106.2(uglify-js@3.19.3)
@@ -8182,11 +8187,11 @@ snapshots:
 
   nestjs-mongoose-crud@2.1.2: {}
 
-  nestjs-typegoose-next@0.1.4(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@11.2.1)(@typegoose/typegoose@13.5.0(mongoose@9.13.4))(mongoose@9.13.4):
+  nestjs-typegoose-next@0.1.4(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/core@11.2.1)(@typegoose/typegoose@13.6.0(mongoose@9.13.4))(mongoose@9.13.4):
     dependencies:
       '@nestjs/common': 11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1)
       '@nestjs/core': 11.2.1(@nestjs/common@11.2.12(class-transformer@0.5.1)(class-validator@0.15.1)(reflect-metadata@0.2.2)(rxjs@7.8.2)(supports-color@8.1.1))(@nestjs/platform-express@11.2.12)(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@typegoose/typegoose': 13.5.0(mongoose@9.13.4)
+      '@typegoose/typegoose': 13.6.0(mongoose@9.13.4)
       is-class: 0.0.9
       mongoose: 9.13.4
       reflect-metadata: 0.1.14
@@ -8622,6 +8627,8 @@ snapshots:
   semver@6.3.1: {}
 
   semver@7.8.5: {}
+
+  semver@7.8.6: {}
 
   send@1.2.1(supports-color@8.1.1):
     dependencies:
