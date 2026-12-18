@@ -42,3 +42,5 @@ allowBuilds:
   "@scarf/scarf": true
   unrs-resolver: true
 strictPeerDependencies: false
+minimumReleaseAgeExclude:
+  - eslint-config-cmyr@3.0.0-beta.2
