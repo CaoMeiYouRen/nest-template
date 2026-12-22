@@ -13,8 +13,23 @@ updates:
       time: "05:00"
       timezone: "Asia/Shanghai"
     ignore:
+      # chalk >=5 为纯 ESM 包，与当前 CommonJS 模板及 Jest 转换链不兼容，待模板迁移 ESM 后再升级
       - dependency-name: "chalk"
-        versions: ["^5.0.0"]
+        versions: [">=5.0.0"]
+      # typescript-eslint 8.76 仅支持 TypeScript <6.1.0，ts-jest 29 仅支持 <7，待上游支持后再升级
+      - dependency-name: "typescript"
+        versions: [">=6.1.0"]
+      # NestJS 12 运行时包为纯 ESM 包，当前 CommonJS 模板迁移 ESM 前暂缓升级，继续使用 NestJS 11
+      - dependency-name: "@nestjs/common"
+        versions: [">=12.0.0"]
+      - dependency-name: "@nestjs/core"
+        versions: [">=12.0.0"]
+      - dependency-name: "@nestjs/platform-express"
+        versions: [">=12.0.0"]
+      - dependency-name: "@nestjs/swagger"
+        versions: [">=12.0.0"]
+      - dependency-name: "@nestjs/testing"
+        versions: [">=12.0.0"]
   - package-ecosystem: github-actions
     directory: /
     open-pull-requests-limit: 20
