@@ -3,7 +3,12 @@
         "module": "commonjs",
         "target": "esnext",
         "declaration": false,
+        "strict": false,
         "noImplicitAny": false,
+        "types": [
+            "node",
+            "jest"
+        ],
         "sourceMap": false,
         "removeComments": true,
         "importHelpers": true,
@@ -13,13 +18,12 @@
         "allowSyntheticDefaultImports": true,
         "strictPropertyInitialization": false,
         "outDir": "./dist",
-        "baseUrl": "./",
         "incremental": true,
         "skipLibCheck": true,
         "paths": {
             "@/*": [
-                "src/*"
-            ],
+                "./src/*"
+            ]
         },
         "lib": [
             "esnext",

@@ -11,7 +11,7 @@
   "private": true,
   "main": "dist/main.js",
   "engines": {
-    "node": ">= 12.9.0"
+    "node": "^22.22.3 || ^24.15.0 || >=26.0.0"
   },
   "scripts": {
     "lint": "cross-env NODE_ENV=production eslint src test --fix --ext .ts,.js",
@@ -84,7 +84,7 @@
     "ts-loader": "^9.6.2",
     "ts-node": "^10.9.2",
     "tsconfig-paths": "^4.2.0",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "jest": {
     "moduleFileExtensions": [
