@@ -164,8 +164,8 @@ importers:
         specifier: ^10.17.0
         version: 10.17.0(supports-color@8.1.1)
       eslint-config-cmyr:
-        specifier: 3.0.0-beta.4
-        version: 3.0.0-beta.4(@typescript-eslint/parser@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(@typescript-eslint/utils@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
+        specifier: 3.0.0
+        version: 3.0.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(@typescript-eslint/utils@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       gulp:
         specifier: ^5.0.1
         version: 5.0.1
@@ -2198,8 +2198,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-cmyr@3.0.0-beta.4:
-    resolution: {integrity: sha512-KlJ0KA7nGH0uU/kki5tMe/4LUdHgM3BpXph6lqYxeZudvYfLgmLx0oqioEi+JOCG7xYgg8ePQV0xIFP8kRmXpA==}
+  eslint-config-cmyr@3.0.0:
+    resolution: {integrity: sha512-FVVoRAZaKEmQWlcCUDPqOn9y+a1Ezr+4S2RVOxp9q+fRc/arvrvtGb/yrBqqXm+NgZ+pgo3zJ7saoxCKYtXYEA==}
     engines: {node: ^22.13.0 || >=24}
     peerDependencies:
       '@eslint-react/eslint-plugin': '>=5.0.0'
@@ -5598,7 +5598,7 @@ snapshots:
 
   '@typescript-eslint/utils@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)':
     dependencies:
-      '@eslint-community/eslint-utils': 4.9.1(eslint@10.17.0(supports-color@8.1.1))
+      '@eslint-community/eslint-utils': 4.10.1(eslint@10.17.0(supports-color@8.1.1))
       '@typescript-eslint/scope-manager': 8.76.0
       '@typescript-eslint/types': 8.76.0
       '@typescript-eslint/typescript-estree': 8.76.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -6540,7 +6540,7 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-cmyr@3.0.0-beta.4(@typescript-eslint/parser@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(@typescript-eslint/utils@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
+  eslint-config-cmyr@3.0.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(@typescript-eslint/utils@8.76.0(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint-import-resolver-node@0.3.10(supports-color@8.1.1))(eslint@10.17.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3):
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.17.0(supports-color@8.1.1))
       '@stylistic/eslint-plugin': 6.1.0(eslint@10.17.0(supports-color@8.1.1))
