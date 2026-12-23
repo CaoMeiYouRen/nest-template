@@ -1,4 +1,5 @@
-import { sleep, timeFormat } from './helper'
+import { jest } from '@jest/globals'
+import { sleep, timeFormat } from './helper.js'
 
 describe('helper', () => {
     describe('sleep', () => {

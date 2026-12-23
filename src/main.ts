@@ -1,17 +1,15 @@
-import { PORT, __DEV__, TRUST_PROXY } from './app.config'
-import path from 'path'
-import { addAlias } from 'module-alias'
-addAlias('@', path.join(__dirname, './'))
+import { pathToFileURL } from 'node:url'
 import { NestFactory } from '@nestjs/core'
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger'
 import { NestExpressApplication } from '@nestjs/platform-express'
 import helmet from 'helmet'
 import { ValidationPipe } from '@nestjs/common'
-import { consoleLogger, fileLogger } from './middlewares/logger.middleware'
-import { TimeoutInterceptor } from './interceptors/timeout.interceptor'
-import { limiter } from './middlewares/limit.middleware'
-import { AllExceptionsFilter } from './filters/all-exceptions.filter'
-import { AppModule } from './app.module'
+import { PORT, __DEV__, TRUST_PROXY } from './app.config.js'
+import { consoleLogger, fileLogger } from './middlewares/logger.middleware.js'
+import { TimeoutInterceptor } from './interceptors/timeout.interceptor.js'
+import { limiter } from './middlewares/limit.middleware.js'
+import { AllExceptionsFilter } from './filters/all-exceptions.filter.js'
+import { AppModule } from './app.module.js'
 
 /**
  * 创建应用并完成全局中间件、过滤器、拦截器、管道的装配。
@@ -53,6 +51,9 @@ export async function bootstrap() {
     return app
 }
 
-if (require.main === module) {
+const entryUrl = process.argv[1] ? pathToFileURL(process.argv[1]).href : undefined
+const isMainModule = entryUrl !== undefined && (import.meta.url === entryUrl || import.meta.url === `${entryUrl}.js`)
+
+if (isMainModule) {
     bootstrap()
 }

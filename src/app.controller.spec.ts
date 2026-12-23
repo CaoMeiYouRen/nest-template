@@ -1,8 +1,10 @@
-import { AppController } from './app.controller'
-import { AppService } from './app.service'
-import { HttpError } from './models/HttpError'
+import { readFileSync } from 'node:fs'
+import { jest } from '@jest/globals'
+import { AppController } from './app.controller.js'
+import { AppService } from './app.service.js'
+import { HttpError } from './models/HttpError.js'
 
-const { name, version } = require('../package.json')
+const { name, version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf-8')) as { name: string, version: string }
 
 describe('AppController', () => {
     let appController: AppController

@@ -1,7 +1,8 @@
+import { jest } from '@jest/globals'
 import { ArgumentsHost, BadRequestException, Logger, NotFoundException } from '@nestjs/common'
-import { AllExceptionsFilter } from './all-exceptions.filter'
-import { HttpError } from '@/models/HttpError'
-import { HttpStatusCode } from '@/models/HttpStatusCode'
+import { HttpError } from '../models/HttpError.js'
+import { HttpStatusCode } from '../models/HttpStatusCode.js'
+import { AllExceptionsFilter } from './all-exceptions.filter.js'
 
 describe('AllExceptionsFilter', () => {
     let filter: AllExceptionsFilter<Error>

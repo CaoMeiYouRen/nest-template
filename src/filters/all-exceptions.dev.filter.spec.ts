@@ -1,10 +1,12 @@
-jest.mock('@/app.config', () => ({ __DEV__: true }))
-
+import { jest } from '@jest/globals'
 import { ArgumentsHost, Logger } from '@nestjs/common'
-import { AllExceptionsFilter } from './all-exceptions.filter'
+
+jest.unstable_mockModule('../app.config.js', () => ({ __DEV__: true }))
+const { AllExceptionsFilter } = await import('./all-exceptions.filter.js')
+type Filter = InstanceType<typeof AllExceptionsFilter>
 
 describe('AllExceptionsFilter（开发环境）', () => {
-    let filter: AllExceptionsFilter<Error>
+    let filter: Filter
     let status: jest.Mock
     let json: jest.Mock
     let host: ArgumentsHost

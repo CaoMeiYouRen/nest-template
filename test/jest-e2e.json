@@ -7,10 +7,18 @@
     "rootDir": ".",
     "testEnvironment": "node",
     "testRegex": ".e2e-(spec|test).ts$",
-    "transform": {
-        "^.+\\.(t|j)s$": "ts-jest"
-    },
+    "extensionsToTreatAsEsm": [
+        ".ts"
+    ],
     "moduleNameMapper": {
-        "^@/(.*)$": "<rootDir>/../src/$1"
+        "^(\\.{1,2}/.*)\\.js$": "$1"
+    },
+    "transform": {
+        "^.+\\.ts$": [
+            "ts-jest",
+            {
+                "useESM": true
+            }
+        ]
     }
 }

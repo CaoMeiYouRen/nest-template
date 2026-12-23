@@ -1,5 +1,5 @@
 import dotenv from 'dotenv'
-import { maskEnv } from './utils/env'
+import { maskEnv } from './utils/env.js'
 const modes = [
     '.env.local',
     '.env',

@@ -6,11 +6,11 @@ import {
     Logger,
 } from '@nestjs/common'
 import { Response } from 'express'
-import { HttpError } from '@/models/HttpError'
-import { ErrorMessageList } from '@/constant/ErrorMessageList'
-import { HttpStatusCode } from '@/models/HttpStatusCode'
-import { __DEV__ } from '@/app.config'
-import { ResponseDto } from '@/models/ResponseDto'
+import { HttpError } from '../models/HttpError.js'
+import { ErrorMessageList } from '../constant/ErrorMessageList.js'
+import { HttpStatusCode } from '../models/HttpStatusCode.js'
+import { __DEV__ } from '../app.config.js'
+import { ResponseDto } from '../models/ResponseDto.js'
 
 /**
  * 全局异常过滤器
@@ -31,7 +31,7 @@ export class AllExceptionsFilter<T extends Error> implements ExceptionFilter {
         const response = ctx.getResponse<Response>()
         let statusCode = HttpStatusCode.INTERNAL_SERVER_ERROR // 500
         let message = '服务器内部错误'
-        let stack = undefined
+        let stack: string | undefined = undefined
         if (e instanceof HttpError) {
             statusCode = e.getStatus()
             message = e.message

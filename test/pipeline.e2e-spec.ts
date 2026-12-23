@@ -1,7 +1,7 @@
 import { AddressInfo } from 'net'
 import { INestApplication } from '@nestjs/common'
 import request from 'supertest'
-import { createApp } from '../src/main'
+import { createApp } from '../src/main.js'
 
 /**
  * 验证全局中间件与异常处理在完整启动流程中生效。

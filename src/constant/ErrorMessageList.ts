@@ -1,4 +1,4 @@
-import { HttpStatusCode } from '@/models/HttpStatusCode'
+import { HttpStatusCode } from '../models/HttpStatusCode.js'
 export const ErrorMessageList = new Map<HttpStatusCode, string>([
     // [200, '响应成功'],
     // [201, '创建成功'],

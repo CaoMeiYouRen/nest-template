@@ -1,5 +1,5 @@
-import { HttpError } from './HttpError'
-import { HttpStatusCode } from './HttpStatusCode'
+import { HttpError } from './HttpError.js'
+import { HttpStatusCode } from './HttpStatusCode.js'
 
 describe('HttpError', () => {
     it('保存状态码、消息与状态文本', () => {

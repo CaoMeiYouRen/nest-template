@@ -1,4 +1,4 @@
-import { maskEnv } from './env'
+import { maskEnv } from './env.js'
 
 describe('maskEnv', () => {
     it('对敏感键的值做脱敏', () => {

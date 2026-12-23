@@ -1,10 +1,11 @@
 import os from 'os'
+import { readFileSync } from 'node:fs'
 import { Controller, Get } from '@nestjs/common'
-import { AppService } from './app.service'
-import { HttpError } from './models/HttpError'
-import { sleep } from './utils/helper'
+import { AppService } from './app.service.js'
+import { HttpError } from './models/HttpError.js'
+import { sleep } from './utils/helper.js'
 
-const { name, version } = require('../package.json')
+const { name, version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf-8')) as { name: string, version: string }
 
 @Controller()
 export class AppController {

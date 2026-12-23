@@ -1,9 +1,10 @@
 import { AddressInfo } from 'net'
+import { readFileSync } from 'node:fs'
 import { INestApplication } from '@nestjs/common'
 import request from 'supertest'
-import { createApp } from '../src/main'
+import { createApp } from '../src/main.js'
 
-const { name, version } = require('../package.json')
+const { name, version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf-8')) as { name: string, version: string }
 
 /**
  * 模板可用性测试：使用 main.ts 中的 createApp 启动完整应用（含全部全局中间件、

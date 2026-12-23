@@ -1,8 +1,8 @@
 import dayjs from 'dayjs'
-import utc from 'dayjs/plugin/utc'
-import timezone from 'dayjs/plugin/timezone'
+import utc from 'dayjs/plugin/utc.js'
+import timezone from 'dayjs/plugin/timezone.js'
 import chalk from 'chalk'
-import { TZ } from '@/app.config'
+import { TZ } from '../app.config.js'
 
 dayjs.extend(utc)
 dayjs.extend(timezone)

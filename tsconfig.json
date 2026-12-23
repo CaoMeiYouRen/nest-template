@@ -1,9 +1,11 @@
 {
     "compilerOptions": {
-        "module": "commonjs",
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "resolvePackageJsonExports": true,
         "target": "esnext",
         "declaration": false,
-        "strict": false,
+        "strict": true,
         "noImplicitAny": false,
         "types": [
             "node",
@@ -14,17 +16,14 @@
         "importHelpers": true,
         "emitDecoratorMetadata": true,
         "experimentalDecorators": true,
+        "isolatedModules": true,
         "esModuleInterop": true,
         "allowSyntheticDefaultImports": true,
         "strictPropertyInitialization": false,
         "outDir": "./dist",
+        "rootDir": ".",
         "incremental": true,
         "skipLibCheck": true,
-        "paths": {
-            "@/*": [
-                "./src/*"
-            ]
-        },
         "lib": [
             "esnext",
             "dom",

@@ -1,8 +1,9 @@
+import { jest } from '@jest/globals'
 import { CallHandler } from '@nestjs/common'
 import { NEVER, firstValueFrom, of, catchError } from 'rxjs'
-import { TimeoutInterceptor } from './timeout.interceptor'
-import { HttpError } from '@/models/HttpError'
-import { TIMEOUT } from '@/app.config'
+import { HttpError } from '../models/HttpError.js'
+import { TIMEOUT } from '../app.config.js'
+import { TimeoutInterceptor } from './timeout.interceptor.js'
 
 describe('TimeoutInterceptor', () => {
     const interceptor = new TimeoutInterceptor()

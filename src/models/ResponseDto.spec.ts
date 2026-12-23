@@ -1,4 +1,4 @@
-import { ResponseDto } from './ResponseDto'
+import { ResponseDto } from './ResponseDto.js'
 
 describe('ResponseDto', () => {
     it('无参时所有字段为空', () => {

@@ -1,7 +1,7 @@
 import path from 'path'
 import morgan from 'morgan'
 import { getStream } from 'file-stream-rotator'
-import { timeFormat } from '@/utils/helper'
+import { timeFormat } from '../utils/helper.js'
 const logDir = path.resolve('logs')
 morgan.token('time', () => timeFormat(Date.now(), 'YYYY-MM-DD HH:mm:ss.SSSZ'))
 morgan.token('time-short', () => timeFormat(Date.now(), 'HH:mm:ss.SSS'))
