@@ -63,7 +63,7 @@
   },
   "devDependencies": {
     "@jest/globals": "^30.5.2",
-    "@nestjs/cli": "^12.0.15",
+    "@nestjs/cli": "^12.1.0",
     "@nestjs/schematics": "^12.1.0",
     "@nestjs/testing": "^12.7.6",
     "@types/debug": "^4.1.13",
